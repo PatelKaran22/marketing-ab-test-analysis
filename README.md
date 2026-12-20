@@ -61,3 +61,7 @@ If I kept going with this, I would:
 
 While learning the method, I worked through a reference notebook whose practical-significance check compared the values the wrong way round: it checked whether the minimum effect was larger than the lower bound of the confidence interval, instead of the other way round, which flips the answer. Catching that made me slow down and make sure I understood each formula before applying it to this dataset.
 
+## Follow-up project
+
+I later built an app that explains results like these in plain English: [AI-powered A/B test results explainer](https://github.com/PatelKaran22/ai-powered-ab-test-results-explainer). Python runs the statistics, a local LLM writes the explanation, and code checks every number before anyone reads it.
+
